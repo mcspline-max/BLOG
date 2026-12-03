@@ -3,7 +3,7 @@ tags:
   - post
 Summary: Sleep is a central part of my mental well-being.
 image_cover:
-draft: true
+draft: false
 ---
 This year was full of stress and anxiety, and with that came a lot of questions about myself and my mental health. Am I being overdramatic about my condition? Is it possible to feel, and fall, this low? What's wrong with me? Those are the kinds of questions that live rent-free in my head. I have part of the answers, but not all of them. But one thing I know for sure, and that has proven true over the last few months (it's not exactly a revelation), is that "sleep is a central part of my mental well-being."
 
